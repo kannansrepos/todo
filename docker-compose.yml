@@ -1,0 +1,7 @@
+services:
+  todo-app:
+    build: .
+    container_name: todo-production-app
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
